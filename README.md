@@ -1,4 +1,5 @@
-# Abdirahman Abdirizack 👋
+<img src="./thumbnail-banner.svg" width="100%" alt="Abdirahman Abdirizack — Frontend developer· React native · Cybersecurity" />
+
 
 Web developer focused on frontend development and building clean, functional interfaces. Currently expanding into React Native and cybersecurity fundamentals.
 
