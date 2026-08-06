@@ -1,28 +1,24 @@
-# Hi, I’m Abdirahman Abdirizack 👋
+# Abdirahman Abdirizack 👋
 
-### 👨‍💻 About Me
-I’m a student and aspiring technologist with a strong interest in **web development, Mobile app dev, cybersecurity, and problem-solving**. I enjoy learning by building projects and improving my skills step by step.
+Web developer focused on frontend development and building clean, functional interfaces. Currently expanding into React Native and cybersecurity fundamentals.
 
-- 🌱 Currently learning: JavaScript, HTML, CSS, React native and cybersecurity basics
-- 🎯 Goal: Become a skilled developer and security professional
-- 🧠 Mindset: Consistency, discipline, and continuous improvement
+## 🛠️ Skills
 
----
-
-### 🛠️ Skills & Tools
 - **Languages:** HTML, CSS, JavaScript
-- **Web:** Responsive design, basic UI/UX
-- **Security:** Cybersecurity fundamentals, SOC concepts, pen teste
+- **Frontend:** Responsive design, UI/UX basics
+- **Security:** Cybersecurity fundamentals, SOC concepts, penetration testing basics
 - **Tools:** Git, GitHub, VS Code
+- **Operating System:** ElementaryOS
 
----
+## 📌 Projects
 
-### 📌 Projects
-- 🔹 **Login Form Validation** – Client-side form validation using JavaScript
-- 🔹 **Responsive Landing Page** – Clean UI with HTML & CSS
-- 🔹 **Practice Repositories** – Daily coding and learning experiments
+<!-- Add 2-3 of your actual projects here. Format below. Without this section, the README has nothing to show. -->
 
-> I focus on writing clean code and improving each project over time.
+- **[Git-GitHub](https://github.com/goobolabs/git-github-bootcamp)** — one-line description of what it does and what you used to build it.
+- **[Pollo-hospital](https://github.com/abdirahmanafjar/pollo-hospital)** — one-line description of what it does and what you used to build it.
 
----
-⭐ *I believe progress comes from showing up and building every day.*
+## Contact
+
+<!-- Add at least one of these -->
+- Email: abdirahmanabdirisack76@gmail.com
+- Portfolio: [abdirahman-afjar.vercel.app](https://abdirahman-afjar.vercel.app)
