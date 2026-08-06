@@ -25,17 +25,4 @@ I’m a student and aspiring technologist with a strong interest in **web develo
 > I focus on writing clean code and improving each project over time.
 
 ---
-
-### 📈 What I’m Working On
-- Building real-world frontend projects
-- Learning how the web works from a security perspective
-- Improving Git & GitHub workflow
-
----
-
-### 🤝 Connect With Me
-- GitHub: https://github.com/abdirahmanafjar
-- Email: abdirahmanabdirisack76@gmail.com
-
----
 ⭐ *I believe progress comes from showing up and building every day.*
