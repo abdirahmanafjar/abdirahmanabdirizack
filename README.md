@@ -14,8 +14,8 @@ Web developer focused on frontend development and building clean, functional int
 
 <!-- Add 2-3 of your actual projects here. Format below. Without this section, the README has nothing to show. -->
 
-- **[Git-GitHub](https://github.com/goobolabs/git-github-bootcamp)** — one-line description of what it does and what you used to build it.
-- **[Pollo-hospital](https://github.com/abdirahmanafjar/pollo-hospital)** — one-line description of what it does and what you used to build it.
+- **[Git-GitHub](https://github.com/goobolabs/git-github-bootcamp)** — is a Git & GitHub Bootcamp which is design to teach young dev about Git & GitHub.
+- **[Pollo-hospital](https://github.com/abdirahmanafjar/pollo-hospital)** — Is a hospital website which is used to display their services and offers.
 
 ## Contact
 
